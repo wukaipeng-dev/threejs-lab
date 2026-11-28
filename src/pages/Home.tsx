@@ -34,6 +34,13 @@ const topics: TopicCard[] = [
     path: "/perspective-camera",
     emoji: "📷",
   },
+  {
+    title: "LineSegment",
+    description:
+      "Render independent line segments with THREE.LineSegments — random scatter, grids, and spirals.",
+    path: "/line-segment",
+    emoji: "📏",
+  },
 ];
 
 export default function Home() {
