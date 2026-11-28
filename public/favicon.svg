@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="edge" x1="0" y1="64" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0070f3"/>
+      <stop offset="1" stop-color="#7928ca"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="64" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0070f3" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#7928ca" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <!-- dark tile -->
+  <rect width="64" height="64" rx="14" fill="#000000"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#333333"/>
+
+  <!-- cube faces (subtle fill) -->
+  <path d="M18 22h28v28H18z" fill="url(#face)"/>
+
+  <!-- wireframe cube -->
+  <g fill="none" stroke="url(#edge)" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+    <!-- front square -->
+    <path d="M18 22h28v28H18z"/>
+    <!-- back square -->
+    <path d="M28 12h28v28H28z"/>
+    <!-- connecting edges -->
+    <path d="M18 22l10-10M46 22l10-10M18 50l10-10M46 50l10-10"/>
+  </g>
+
+  <!-- vertices -->
+  <g fill="#ededed">
+    <circle cx="18" cy="22" r="2.6"/>
+    <circle cx="46" cy="22" r="2.6"/>
+    <circle cx="18" cy="50" r="2.6"/>
+    <circle cx="46" cy="50" r="2.6"/>
+    <circle cx="28" cy="12" r="2.6"/>
+    <circle cx="56" cy="12" r="2.6"/>
+    <circle cx="28" cy="40" r="2.6"/>
+    <circle cx="56" cy="40" r="2.6"/>
+  </g>
+</svg>
