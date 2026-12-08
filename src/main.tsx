@@ -9,6 +9,8 @@ import SceneBackground from "./pages/SceneBackground";
 import Fog from "./pages/Fog";
 import PerspectiveCamera from "./pages/PerspectiveCamera";
 import LineSegment from "./pages/LineSegment";
+import Line from "./pages/Line";
+import Mesh from "./pages/Mesh";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
@@ -21,6 +23,8 @@ createRoot(document.getElementById("root")!).render(
           <Route path="/fog" element={<Fog />} />
           <Route path="/perspective-camera" element={<PerspectiveCamera />} />
           <Route path="/line-segment" element={<LineSegment />} />
+          <Route path="/line" element={<Line />} />
+          <Route path="/mesh" element={<Mesh />} />
         </Routes>
       </BrowserRouter>
     </ThemeProvider>

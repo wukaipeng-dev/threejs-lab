@@ -57,6 +57,19 @@ const topics: TopicCard[] = [
     path: "/line-segment",
     emoji: "📏",
   },
+  {
+    title: "Line",
+    description: "Line",
+    path: "/line",
+    emoji: "🦴"
+  },
+  {
+    title: "Mesh",
+    description:
+      "Combine geometries and materials in THREE.Mesh — inspect segments, wireframes, flat shading, and PBR properties.",
+    path: "/mesh",
+    emoji: "🧊",
+  },
 ];
 
 export default function Home() {
